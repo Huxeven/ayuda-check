@@ -1,0 +1,17 @@
+{
+  "name": "ayuda-check-ocr-vendor",
+  "private": true,
+  "description": "Downloads PaddleOCR.js, its runtime, the PP-OCRv5 models and PDF.js into assets/vendor so AYUDA-CHECK can scan documents offline.",
+  "type": "module",
+  "scripts": {
+    "vendor": "node vendor-ocr.mjs"
+  },
+  "dependencies": {
+    "@paddleocr/paddleocr-js": "0.4.2",
+    "onnxruntime-web": "1.24.3",
+    "pdfjs-dist": "4.10.38"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

@@ -1,0 +1,7 @@
+config/config.local.php
+storage/uploads/*
+!storage/uploads/index.html
+storage/logs/*
+!storage/logs/index.html
+tools/node_modules/
+.DS_Store
