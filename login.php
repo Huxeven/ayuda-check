@@ -55,24 +55,6 @@ auth_start('Sign in');
     <button class="btn btn-primary btn-lg btn-block" type="submit">Sign in</button>
     <div class="auth-divider">New here?</div>
     <a class="btn btn-outline btn-lg btn-block" href="<?= e(url('register.php')) ?>"><?= icon('user', 18) ?>Create resident account</a>
-    <details class="demo-pop">
-      <summary><?= icon('key', 14) ?>Demo accounts</summary>
-      <div class="demo-list">
-        <?php foreach ([['captain', 'Captain@2026', 'Captain'], ['secretary', 'Secretary@2026', 'Secretary'], ['juan', 'Resident@2026', 'Resident']] as [$un, $pw, $label]): ?>
-          <button type="button" data-demo-user="<?= e($un) ?>" data-demo-pass="<?= e($pw) ?>"><?= e($label) ?>: <code><?= e($un) ?></code> / <code><?= e($pw) ?></code></button>
-        <?php endforeach; ?>
-        <span>Other residents: maria, pedro, ana, jose, liza</span>
-      </div>
-    </details>
   </div>
 </form>
-<script>
-document.addEventListener('click', function (e) {
-  var b = e.target.closest('[data-demo-user]');
-  if (!b) return;
-  document.getElementById('username').value = b.dataset.demoUser;
-  document.getElementById('password').value = b.dataset.demoPass;
-  document.getElementById('password').focus();
-});
-</script>
 <?php auth_end();
